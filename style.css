@@ -99,3 +99,49 @@ nav a:hover{
     font-family: monospace;   
     margin-left: 10px;
 }
+
+.page {
+    padding: 35px 5%;
+}
+
+.page p{
+    color: lightblue;
+}
+
+.kpi-grid{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 16px;
+    margin-bottom: 30px;
+}
+
+.kpi-card{
+    background: black;
+    border: 1px solid darkblue;
+    border-radius: 12px;
+    padding: 22px;
+    transition: 0.2s;
+}
+
+.kpi-card:hover{
+    transform: translateY(-3px);
+    border-color: #54a5ff;
+}
+
+.kpi-card span{
+    color: gray;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.kpi-card h1{
+    color: blue;
+    font-size: 29px;
+    margin: 14px 0 8px;
+}
+
+.kpi-card p{
+    color: #91a8c5;
+    font-size: 12px;
+}
